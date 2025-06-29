@@ -1,0 +1,3 @@
+[submodule "MinSizeKmeans"]
+	path = MinSizeKmeans
+	url = git@github.com:sara-fish/MinSizeKmeans.git

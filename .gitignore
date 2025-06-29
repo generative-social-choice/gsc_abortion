@@ -1,0 +1,11 @@
+__pycache__/
+test.ipynb
+.DS_Store
+*.DS_Store
+todo.md
+.vscode/
+Generative_Social_Choice.egg-info/
+generative_social_choice/experiment_logs
+.venv/
+merged.csv
+.ruff_cache
