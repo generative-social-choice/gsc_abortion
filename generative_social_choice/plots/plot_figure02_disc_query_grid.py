@@ -1,6 +1,9 @@
 ## imports
 import ast
 import pandas as pd
+import matplotlib
+
+matplotlib.use("Agg")  # Use non-interactive backend
 import matplotlib.pyplot as plt
 
 from collections import Counter
@@ -90,7 +93,7 @@ def main():
     colors = {
         "i higher prediction": "#cb5a6b",  # Updated color for i higher prediction
         "equal prediction": "#d3d3d3",  # Neutral gray for equal prediction and empty cells
-        "j higher prediction": "#687cbc",  # Updated color for j higher prediction
+        "j higher prediction": "#788ccc",  # Updated color for j higher prediction
     }
 
     for i in indices:
