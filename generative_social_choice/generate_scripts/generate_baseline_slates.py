@@ -81,7 +81,9 @@ def main():
     for i, agent in enumerate(agents):
         agents_data_str += f"Person {i+1}\n"
         agents_data_str += str(
-            agent.data[agent.data["statement"].isna()]
+            agent.data[
+                agent.data["statement"].isna()
+            ]  # this filters out rating questions
             .dropna(axis=1)
             .to_json(orient="records")
         )
